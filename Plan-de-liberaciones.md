@@ -11,7 +11,7 @@ Conforme vayamos madurando como equipo, puede que cambiemos nuestro ciclo de vid
 
 ## Primera liberación a producción
 
-Como nuestras iteraciones durarán 3 semanas al principio, planeamos desplegar a producción por primera vez después de 2 iteraciones, e iniciaremos el 10 de marzo nuestra fase de construcción, pensamos tener la primera versión de la solución consumible en producción el 28 de abril. 
+Como nuestras iteraciones durarán 3 semanas al principio, planeamos desplegar a producción por primera vez después de 2 iteraciones, e iniciaremos el 10 de marzo nuestra fase de construcción, pensamos tener la primera versión de la solución consumible en producción el 28 de abril. Puedes consultar nuestro plan de liberaciones (o Roadmap) en el siguiente enlace: https://snorlax-reli.atlassian.net/jira/software/projects/SNLX/boards/1/roadmap?timeline=MONTHS&shared=&atlOrigin=eyJpIjoiNDM3MjNlNmQ1YmViNDM4ZGIwNDNkNmY5MmUyZWNjODYiLCJwIjoiaiJ9
 
 ## Liberaciones internas
 
