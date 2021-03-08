@@ -6,6 +6,10 @@ Ya que nuestros socios formadores, la Red de Librerías Independientes (RELI), n
 
 Debido a los problemas actuales de RELI y la cantidad de supuestos sobre diferentes detalles que pueden irse resolviendo durante la construcción y desarrollo del proyecto, optamos por llevar una arquitectura por capas, `Clean Architecture` en específico. La capacidad de abstracción que nos permite este patrón arquitectural, nos será util para manejar los supuestos de una manera correcta, sin tener que reescribir ningún componente técnico de la solución. 
 
+![Clean architecture diagram](https://blog.cleancoder.com/uncle-bob/images/2012-08-13-the-clean-architecture/CleanArchitecture.jpg)
+
+Si tienes dudas o no conoces `Clean architecture`, por favor lee [éste](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html) artículo por Robert Martin (Uncle Bob)
+
 ## Stack de tecnologías
 
 Se propusieron los siguientes stacks de tecnologías para construir la solución:
