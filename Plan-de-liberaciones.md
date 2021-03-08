@@ -1,6 +1,6 @@
 ## Cadencia de desarrollo
 
-Ya que el ciclo de bisa es [Ágil e Iterativo](https://www.pmi.org/disciplined-agile/lifecycle/agile-lifecycle) (Basado en Scrum), tenemos planeadas las fases de cada iteración de la siguiente manera:
+Ya que el ciclo de vida es [Ágil e Iterativo](https://www.pmi.org/disciplined-agile/lifecycle/agile-lifecycle) (Basado en Scrum), tenemos planeadas las fases de cada iteración de la siguiente manera:
 
   * Iteraciones: 3 semanas;
     * Sesiones de planeación de iteración: 4-6 horas;
