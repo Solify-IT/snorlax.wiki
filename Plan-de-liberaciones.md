@@ -11,7 +11,7 @@ Conforme vayamos madurando como equipo, puede que cambiemos nuestro ciclo de vid
 
 ## Primera liberación a producción
 
-Como nuestras iteraciones durarán 3 semanas al principio, planeamos desplegar a producción por primera vez después de 2 iteraciones, e iniciaremos el 10 de marzo nuestra fase de construcción, pensamos tener la primera versión de la solución consumible en producción el 28 de mayo. 
+Como nuestras iteraciones durarán 3 semanas al principio, planeamos desplegar a producción por primera vez después de 2 iteraciones, e iniciaremos el 10 de marzo nuestra fase de construcción, pensamos tener la primera versión de la solución consumible en producción el 28 de abril. 
 
 ## Liberaciones internas
 
