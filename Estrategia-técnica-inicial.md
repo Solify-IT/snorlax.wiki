@@ -18,12 +18,12 @@ En el lado del `frontend`, decidimos igualmente llevar una arquitectura por capa
 
 Como puedes ver, la aplicación se dividirá en 6 capas, cada una con un solo objetivo específico. Se explicarán desde la capa más céntrica:
 
-  * Component: será la unidad mínima del proyecto, con la función de mostrar información al usuario. Se construirán con el propósito de reutilizarse la mayor cantidad de veces posibles;
-  * Compound: encargado de inyectar datos, funciones y lógica a los componentes. Esta capa es añadida a la arquitectura con el propósito de hacer los componentes lo más _testeables_ posibles, sin hacer mock de librerías o clientes de terceros. 
-  * View: su función principal es armar y juntar diferentes componentes (con sus respectivos `compounds`) y mostrarlos a los usuarios en forma de una página de la aplicación;
-  * Router: ya que nuestra solución será una SPA (Single Page Application), necesitamos una capa para manejar las diferentes rutas y mostrar sus respectivas `views`. Según lo planeado, [react-router-dom](https://reactrouter.com/) nos ayudaría demasiado para manejar esta capa de abstracción;
-  * Backend Client: esta capa será la encargada de comunicar toda nuestra interacción (Queries y Mutations) con la API del servicio `backend`; y 
-  * App: capa encargada de inyectar cualquier dependencia de contexto y manejo de estados a las capas interiores. 
+  * **Component**: será la unidad mínima del proyecto, con la función de mostrar información al usuario. Se construirán con el propósito de reutilizarse la mayor cantidad de veces posibles;
+  * **Compound**: encargado de inyectar datos, funciones y lógica a los componentes. Esta capa es añadida a la arquitectura con el propósito de hacer los componentes lo más _testeables_ posibles, sin hacer mock de librerías o clientes de terceros. 
+  * **View**: su función principal es armar y juntar diferentes componentes (con sus respectivos `compounds`) y mostrarlos a los usuarios en forma de una página de la aplicación;
+  * **Router**: ya que nuestra solución será una SPA (Single Page Application), necesitamos una capa para manejar las diferentes rutas y mostrar sus respectivas `views`. Según lo planeado, [react-router-dom](https://reactrouter.com/) nos ayudaría demasiado para manejar esta capa de abstracción;
+  * **Backend Client**: esta capa será la encargada de comunicar toda nuestra interacción (Queries y Mutations) con la API del servicio `backend`; y 
+  * **App**: capa encargada de inyectar cualquier dependencia de contexto y manejo de estados a las capas interiores. 
 
 ## Stack de tecnologías
 
