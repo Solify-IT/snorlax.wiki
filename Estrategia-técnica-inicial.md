@@ -14,7 +14,7 @@ Si tienes dudas, no conoces o quieres aprender a detalle `Clean architecture`, p
 
 En el lado del `frontend`, decidimos igualmente llevar una arquitectura por capas, en este caso el patron `Compound`. 
 
-![Frontend layer architecture](https://github.com/Solify-IT/snorlax/blob/master/docs/Frontend%20Architecture.png)
+![Frontend layer architecture](https://github.com/Solify-IT/snorlax/blob/main/docs/Frontend%20Architecture.png)
 
 Como puedes ver, la aplicación se dividirá en 6 capas, cada una con un solo objetivo específico. Se explicarán desde la capa más céntrica:
 
