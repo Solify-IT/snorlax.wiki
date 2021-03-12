@@ -13,7 +13,7 @@ Conforme vayamos madurando como equipo, puede que cambiemos nuestro ciclo de vid
 
 Como nuestras iteraciones durarán 3 semanas al principio, planeamos desplegar a producción por primera vez después de 2 iteraciones, e iniciaremos el 17 de marzo nuestra fase de construcción, pensamos tener la primera versión de la solución consumible en producción el 28 de abril. 
 
-![Plan de liberaciones](https://github.com/Solify-IT/snorlax/blob/main/docs/snorlax_2021-03-08_02.40pm.png)
+![Plan de liberaciones](https://github.com/Solify-IT/snorlax/blob/main/docs/snorlax_roadmap.png)
 
 ## Liberaciones internas
 
