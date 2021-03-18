@@ -1,1 +1,18 @@
 Welcome to the snorlax wiki!
+
+## Misión
+
+Facilitar el trabajo de los libreros independientes para que puedan enfocar el tiempo que ocupaban en actividades repetitivas en otras que aporten al crecimiento de su librería.
+
+## Visión
+
+Que los libreros sean libreros y no trabajadores de almacén. 
+
+
+## Objetivos a alcanzar
+
+* Facilitar a los libreros la alta y baja de libros, reduciendo el tiempo de registro de días a horas, usando un sistema web de modo que se pueda invertir ese tiempo en otras actividades que también generan valor para la librería, a más tardar el 28 de abril.
+
+* Simplificar la consulta de disponibilidad de libros entre la red, reduciendo el tiempo actual de horas a segundos, a través de un buscador compartido de inventario mediante el cual se brindará un mejor servicio a sus clientes, a más tardar el 28 de abril.
+
+
