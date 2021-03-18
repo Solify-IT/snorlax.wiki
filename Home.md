@@ -16,3 +16,6 @@ Que los libreros sean libreros y no trabajadores de almacén.
 * Simplificar la consulta de disponibilidad de libros entre la red, reduciendo el tiempo actual de horas a segundos, a través de un buscador compartido de inventario mediante el cual se brindará un mejor servicio a sus clientes, a más tardar el 28 de abril.
 
 
+## Necesidad a resolver
+
+Agilizar los procesos que se llevan a cabo dentro de las librerías tales como la alta y baja de libros al inventario, así como una visualización de reportes y consulta de existencias de libros entre los integrantes de la red.
