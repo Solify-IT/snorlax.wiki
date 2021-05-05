@@ -1,3 +1,5 @@
+# Handbook de Arquitectura
+
 Ya que nuestros socios formadores, la Red de Librerías Independientes (RELI), no cuentan con una solución actual a su problema, optamos por construir una desde cero. En esta página se describe la estrategia técnica inicial con la que se construirá dicha solución. 
 
 ## Estructura de alto nivel
