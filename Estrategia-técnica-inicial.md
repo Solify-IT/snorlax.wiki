@@ -83,7 +83,9 @@ Como puedes ver, la aplicación se divide en 6 capas, cada una con un solo objet
 
 ## Infraestructura
 
-La aplicación en producción se encuentra hospedada en Heroku, un servicio de Web Hosting que nos pareció adecuado para las necesidades y limitaciones del socio formador RELI. 
+La aplicación en producción se encuentra hospedada en Heroku, un servicio de Web Hosting que nos pareció adecuado para las necesidades y limitaciones del socio formador RELI. Para realizar nuestros deploys, creamos un CI/CD Pipeline que nos automatiza demasiados procesos:
+
+![CICD Pipeline](https://user-images.githubusercontent.com/11434828/117089496-4ea39e00-ad1b-11eb-81d5-6112948c75aa.png)
 
 [1]: https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html
 [2]: https://reactrouter.com/
